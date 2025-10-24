@@ -1,0 +1,77 @@
+// import { Garage, User } from "@/lib/types/admin";
+
+export const adminRoutes = [
+  { href: '/admin/dashboard', src: "/assets/admin/sidebar/dashboard.svg", activeSrc: "/assets/admin/sidebar/activeDashboard.svg", title: 'Dashboard', translationKey: 'dashboard' },
+  { href: '/admin/vehicle-owner-users', src: "/assets/common/whiteSteering.png", activeSrc: "/assets/common/activeSteering.png", title: 'Vehicle Owner', translationKey: 'vehicleOwner' },
+  { href: '/admin/garage-owner-users', src: "/assets/admin/sidebar/garage.svg", activeSrc: "/assets/admin/sidebar/activeGarage.svg", title: 'Garage Owner', translationKey: 'garageOwner' },
+  { href: '/admin/vehicle-list', src: "/assets/common/vehicleWhite.svg", activeSrc: "/assets/common/activeVehicle.svg", title: 'Vehicle List', translationKey: 'vehicleList' },
+  { href: '/admin/advertising', src: "/assets/admin/sidebar/advertising.svg", activeSrc: "/assets/admin/sidebar/activeAdvertising.svg", title: 'Advertising', translationKey: 'advertising' },
+  { href: '/admin/ad', src: "/assets/admin/sidebar/banner.svg", activeSrc: "/assets/admin/sidebar/activeBanner.svg", title: 'Manage Ads', translationKey: 'manageAds' },
+  { href: '/admin/import-make-model', src: "/assets/admin/sidebar/csvWhite.svg", activeSrc: "/assets/admin/sidebar/csvBlue.svg", title: 'Vehicle Data Import', translationKey: 'vehicleDataImport' },
+  { href: '/admin/profile', src: "/assets/common/profileWhite.svg", activeSrc: "/assets/common/profileBlue.svg", title: 'Profile', translationKey: 'profile' },
+];
+
+// export const garages: Garage[] = [
+//   { name: 'AutoFix Central', owner: 'Juan Martinez', type: 'Car Wash', services: 'General Maintenance', status: 'Approved' },
+//   { name: 'Electra EV Pro', owner: 'Maria Gonzales', type: 'EV Specialist', services: 'Tire Services', status: 'Pending' },
+//   { name: 'Speedy Motors', owner: 'Lucas Ramirez', type: 'EV Specialist', services: 'Paint/Bodywork', status: 'Approved' },
+//   { name: 'Clean & Shine', owner: 'Sofia Herrera', type: 'Car Wash', services: 'EV Specialties', status: 'Approved' },
+//   { name: 'TurboTaller', owner: 'Maria Gonzales', type: 'Car Wash', services: 'To-Home Services', status: 'Approved' },
+//   { name: 'EcoDrive Garage', owner: 'Carlos Ruiz', type: 'EV Specialist', services: 'Battery Repair', status: 'Approved' },
+//   { name: 'Precision Auto Works', owner: 'Ana Lopez', type: 'General Repair', services: 'Engine Diagnostics', status: 'Pending' },
+//   { name: 'Shiny Wheels', owner: 'Javier Torres', type: 'Car Wash', services: 'Detailing & Waxing', status: 'Approved' },
+//   { name: 'Volt Motors', owner: 'Elena Diaz', type: 'EV Specialist', services: 'Charging Station Installation', status: 'Approved' },
+//   { name: 'QuickFix Garage', owner: 'Miguel Sanchez', type: 'General Repair', services: 'Brake Services', status: 'Approved' },
+
+//   { name: 'Clean Sweep Garage', owner: 'Lucia Morales', type: 'Car Wash', services: 'Interior Cleaning', status: 'Pending' },
+//   { name: 'Electric Avenue', owner: 'Ricardo Alvarez', type: 'EV Specialist', services: 'Software Updates', status: 'Approved' },
+//   { name: 'BodyPro Paints', owner: 'Paula Fernandez', type: 'General Repair', services: 'Bodywork', status: 'Approved' },
+//   { name: 'Spark EV Care', owner: 'Hector Castillo', type: 'EV Specialist', services: 'Battery Replacement', status: 'Pending' },
+//   { name: 'Wash Masters', owner: 'Daniela Ortiz', type: 'Car Wash', services: 'Waxing & Polishing', status: 'Approved' },
+//   { name: 'Green Wheels Garage', owner: 'Felipe Navarro', type: 'EV Specialist', services: 'EV Tire Services', status: 'Approved' },
+//   { name: 'Speed Garage', owner: 'Gabriela Rios', type: 'General Repair', services: 'Transmission Repair', status: 'Approved' },
+//   { name: 'AutoGlow', owner: 'Andres Mendoza', type: 'Car Wash', services: 'Headlight Restoration', status: 'Pending' },
+//   { name: 'Battery Experts', owner: 'Lorena Castillo', type: 'EV Specialist', services: 'Battery Diagnostics', status: 'Approved' },
+//   { name: 'Precision Paint Shop', owner: 'Esteban Delgado', type: 'General Repair', services: 'Custom Paint Jobs', status: 'Approved' },
+
+//   { name: 'Tire Pros', owner: 'Sandra Vega', type: 'General Repair', services: 'Tire Replacement', status: 'Approved' },
+//   { name: 'Electric Motion', owner: 'Jorge Pena', type: 'EV Specialist', services: 'Motor Repair', status: 'Pending' },
+//   { name: 'EcoClean', owner: 'Natalia Medina', type: 'Car Wash', services: 'Eco-friendly Cleaning', status: 'Approved' },
+//   { name: 'PowerDrive', owner: 'Diego Castillo', type: 'EV Specialist', services: 'Charging Systems', status: 'Approved' },
+//   { name: 'AutoShine', owner: 'Mariana Ruiz', type: 'Car Wash', services: 'Exterior Wash', status: 'Pending' },
+//   { name: 'FixIt Garage', owner: 'Pablo Sanchez', type: 'General Repair', services: 'Engine Repair', status: 'Approved' },
+//   { name: 'VoltCare', owner: 'Lorena Flores', type: 'EV Specialist', services: 'Charging Cable Sales', status: 'Approved' },
+//   { name: 'Car Spa', owner: 'Alberto Jimenez', type: 'Car Wash', services: 'Full-Service Wash', status: 'Approved' },
+//   { name: 'Motor Medics', owner: 'Veronica Campos', type: 'General Repair', services: 'Diagnostics', status: 'Pending' },
+//   { name: 'Electric Surge', owner: 'Raul Moreno', type: 'EV Specialist', services: 'Software Diagnostics', status: 'Approved' },
+
+//   { name: 'Sparkle Garage', owner: 'Marta Lopez', type: 'Car Wash', services: 'Interior Vacuuming', status: 'Approved' },
+//   { name: 'EV Pros', owner: 'Francisco Diaz', type: 'EV Specialist', services: 'High Voltage Repair', status: 'Pending' },
+//   { name: 'Diamond Detailing', owner: 'Lucia Sanchez', type: 'Car Wash', services: 'Detailing', status: 'Approved' },
+//   { name: 'Auto Revive', owner: 'Carlos Morales', type: 'General Repair', services: 'Engine Overhaul', status: 'Approved' },
+//   { name: 'GreenCharge Garage', owner: 'Andrea Torres', type: 'EV Specialist', services: 'Home Charger Setup', status: 'Approved' },
+//   { name: 'Fast Lane', owner: 'Ricardo Vega', type: 'General Repair', services: 'Brake Replacement', status: 'Pending' },
+//   { name: 'EcoWash', owner: 'Gabriela Perez', type: 'Car Wash', services: 'Waterless Wash', status: 'Approved' },
+//   { name: 'ChargePoint Service', owner: 'Miguel Castillo', type: 'EV Specialist', services: 'Charging Station Repair', status: 'Approved' },
+//   { name: 'Pro Paint Garage', owner: 'Daniela Moreno', type: 'General Repair', services: 'Custom Paint', status: 'Approved' },
+//   { name: 'Turbo Tune', owner: 'Javier Lopez', type: 'General Repair', services: 'Performance Tuning', status: 'Approved' },
+
+//   { name: 'Shiny Auto', owner: 'Marisol Gomez', type: 'Car Wash', services: 'Wax & Polish', status: 'Pending' },
+//   { name: 'EV Tech Garage', owner: 'Alejandro Rivera', type: 'EV Specialist', services: 'Diagnostics & Repair', status: 'Approved' },
+//   { name: 'Auto Renew', owner: 'Paola Cruz', type: 'General Repair', services: 'Oil Change', status: 'Approved' },
+//   { name: 'CleanRide', owner: 'Esteban Herrera', type: 'Car Wash', services: 'Interior Detailing', status: 'Approved' },
+//   { name: 'GreenVolt Services', owner: 'Sandra Morales', type: 'EV Specialist', services: 'Battery Testing', status: 'Pending' },
+//   { name: 'Speedy Repairs', owner: 'Diego Jimenez', type: 'General Repair', services: 'Tire Alignment', status: 'Approved' },
+//   { name: 'Pure Shine', owner: 'Maria Fernandez', type: 'Car Wash', services: 'Full-Service Wash', status: 'Approved' },
+//   { name: 'Electric Expert', owner: 'Jorge Sanchez', type: 'EV Specialist', services: 'Electrical Repair', status: 'Approved' },
+//   { name: 'BodyCare Garage', owner: 'Ana Lopez', type: 'General Repair', services: 'Dent Removal', status: 'Pending' },
+//   { name: 'TurboWash', owner: 'Miguel Ramirez', type: 'Car Wash', services: 'Express Wash', status: 'Approved' },
+// ];
+
+// export const users: User[] = [
+//   { id:1, fullName: "Carlos Ortega", email: "carlos@example.com", role: "Customer", vehiclesRegistered: 2, status: "Active", country: "Pakistan", no_of_vehicles: 1, no_of_workshops: null},
+//   { id:2, fullName: "Natalia Rivera", email: "natalia@speedymotors.cl", role: "Seller", vehiclesRegistered: 1, status: "Pending", country: "Pakistan", no_of_vehicles: 1, no_of_workshops: null },
+//   { id:3, fullName: "Andres Silva", email: "andres_silva@gmail.com", role: "Customer", vehiclesRegistered: "10 (Garage Linked)", status: "Active", country: "Pakistan", no_of_vehicles: 1, no_of_workshops: null },
+//   { id:4, fullName: "Veronica Torres", email: "veronica@autofix.com.mx", role: "Seller", vehiclesRegistered: "5 (Garage Linked)", status: "Active", country: "Pakistan", no_of_vehicles: 1, no_of_workshops: null },
+//   { id:5, fullName: "Miguel Reyes", email: "miguelr89@hotmail.com", role: "Seller", vehiclesRegistered: 0, status: "Active", country: "Pakistan", no_of_vehicles: 1, no_of_workshops: null },
+// ];

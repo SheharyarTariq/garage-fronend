@@ -1,0 +1,63 @@
+name: Deploy Frontend to EC2
+
+on:
+  push:
+    branches:
+      - master
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Setup SSH
+        uses: webfactory/ssh-agent@v0.9.0
+        with:
+          ssh-private-key: ${{ secrets.SSH_PRIVATE_KEY }}
+
+      - name: Deploy to EC2
+        run: |
+          ssh -o StrictHostKeyChecking=no ${{ secrets.SERVER_USER }}@${{ secrets.SERVER_IP }} << 'EOF'
+            set -e
+
+            cd Mitaller/mitaller-frontend
+
+            echo "📦 Backing up current build..."
+            if [ -d build ]; then
+              rm -rf ../build_backup
+              cp -r build ../build_backup
+            fi
+
+            echo "⬇️ Pulling latest code..."
+            git pull origin master
+            npm install
+
+            echo "⚡ Running build..."
+            if ! npm run build; then
+              echo "❌ Build failed! Restoring previous build..."
+              rm -rf build
+              mv ../build_backup ./build
+              pm2 restart 0
+              exit 1
+            fi
+
+            echo "🚀 Build successful, restarting app..."
+            pm2 restart 0
+          EOF
+
+  notify-on-failure:
+    needs: deploy
+    if: failure()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send mail
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          username: ${{ secrets.SMTP_USER }}
+          password: ${{ secrets.SMTP_PASS }}
+          subject: "🚨 Frontend Deploy Failed & Rolled Back"
+          to: sheharyar.tariq@teamstack360.co
+          from: "CI/CD Bot <${{ secrets.SMTP_USER }}>"
+          body: "The deployment of frontend to EC2 failed. The previous build was restored and app restarted."

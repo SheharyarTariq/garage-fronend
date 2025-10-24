@@ -1,0 +1,99 @@
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import 'react-multi-carousel/lib/styles.css';
+
+@theme {
+  --font-Urbanist: "Urbanist", "sans-serif";
+  --font-Poppins: "Poppins", "sans-serif";
+  /* --font-DmSans: "DM Sans", "sans-serif"; */
+  --font-QuicksandBold: "Quicksand", sans-serif;
+  --breakpoint-xs: 345px;
+  /* --color-Primary: #1daeff; */
+  --color-Primary: #1faefd;
+  --color-Secondary: #e5e7ff;
+  --color-DimPrimary: #1faefd26;
+  --color-LavenderBlue: #eef1fb;
+  --color-DarkLavender: #585981;
+  --color-Indigo: #110229;
+  --color-LightGray: #8f90a6;
+  --color-Border: #dcdceb;
+  --color-CharcoalBlue: #050b20;
+  --color-SlateGray: #404b52;
+  --color-OffWhite: #f7f7f7;
+  --color-CharcoalBlack: #252728;
+  --color-LightBlueBharcoal: #263238;
+  --color-Gray: #5e5e5e;
+  --color-GhostWhite: #f8f8ff;
+  --color-Whitesmoke: #f5f5f5;
+  --color-PlatinumGray: #eeeeee;
+  --color-LimeGreen: #c3de3e;
+  --color-JetGray: #333333;
+  --color-LavenderGray: #b5b7c0;
+  --color-DeepSpaceBlue: #000c21;
+  --color-DimGray: #6a6a6a;
+  --color-Lavender: #dbdeff;
+  --color-DullBlack: #292929;
+  --color-DarkGray: #545454;
+  --color-Silver: #d3d3d3;
+  --color-DarkSilver: #4f4f4f;
+  --color-FieryRose: #EE5050;
+  --color-SmokeyGraphite: #212426;
+  --color-PaleBlue: #EFF1F3;
+}
+h1, h2, .bold-title {
+  font-family: var(--font-QuicksandBold);
+  font-weight: 700;
+}
+
+body {
+  font-family: var(--font-Urbanist);
+  font-weight: 400; /* regular */
+}
+
+.react-international-phone-input-container .react-international-phone-input {
+  height: 54px !important;
+  width: 100% !important;
+  border-radius: 0 10px 10px 0 !important;
+  border-color: #d3d3d3;
+  background-color: transparent !important;
+  font-size: 16px !important; 
+}
+
+.react-international-phone-country-selector-button {
+  height: 54px !important;
+  padding: 0 8px !important;
+  border-radius: 8px !important;
+  border-radius: 10px 0 0 10px !important;
+  background-color: transparent !important;
+  font-size: 16px !important; 
+}
+
+.react-multiple-carousel__arrow {
+  z-index: 5 !important;
+}
+
+.thin-icon {
+  stroke-width: 1;
+}
+
+.ck-content {
+	font-family: 'Urbanist';
+	line-height: 1.6;
+	word-break: break-word;
+}
+
+* {
+  -webkit-overflow-scrolling: touch;
+}
+
+html, body {
+  -ms-overflow-style: none; 
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
